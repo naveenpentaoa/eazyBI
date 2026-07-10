@@ -1,0 +1,2 @@
+# eazyBI
+eazyBI mdx scripts
