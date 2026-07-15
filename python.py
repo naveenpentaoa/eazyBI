@@ -1,1 +1,1 @@
-//pyton
+//pyton script
